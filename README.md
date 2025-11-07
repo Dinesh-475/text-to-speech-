@@ -18,5 +18,4 @@ index.html
 style.css
 script.js
 
-#DESCRIPTION
-It is a veery simpel prooject by importing some google liberary n voices etc 
+
